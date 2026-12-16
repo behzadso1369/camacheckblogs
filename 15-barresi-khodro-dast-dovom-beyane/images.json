@@ -1,0 +1,44 @@
+[
+    {
+        "file_name":  "hero-used-car-15-checks-before-deposit",
+        "status":  "generated",
+        "image_role":  "hero",
+        "suggested_aspect_ratio":  "16:9",
+        "generated_url":  "images/hero-used-car-15-checks-before-deposit.jpg"
+    },
+    {
+        "file_name":  "section-car-documents-vin-check",
+        "status":  "generated",
+        "image_role":  "section",
+        "suggested_aspect_ratio":  "4:3",
+        "generated_url":  "images/section-car-documents-vin-check.jpg"
+    },
+    {
+        "file_name":  "section-body-paint-thickness-check",
+        "status":  "generated",
+        "image_role":  "section",
+        "suggested_aspect_ratio":  "4:3",
+        "generated_url":  "images/section-body-paint-thickness-check.jpg"
+    },
+    {
+        "file_name":  "section-cold-engine-start-check",
+        "status":  "generated",
+        "image_role":  "section",
+        "suggested_aspect_ratio":  "4:3",
+        "generated_url":  "images/section-cold-engine-start-check.jpg"
+    },
+    {
+        "file_name":  "section-test-drive-used-car",
+        "status":  "generated",
+        "image_role":  "section",
+        "suggested_aspect_ratio":  "4:3",
+        "generated_url":  "images/section-test-drive-used-car.jpg"
+    },
+    {
+        "file_name":  "section-earnest-money-contract-car",
+        "status":  "generated",
+        "image_role":  "section",
+        "suggested_aspect_ratio":  "4:3",
+        "generated_url":  "images/section-earnest-money-contract-car.jpg"
+    }
+]
